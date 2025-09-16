@@ -1,0 +1,30 @@
+@media screen and (max-width: 600px) {
+.title h1{
+    font-size: 19px;
+}
+
+.get-started button{
+    font-size: 17px;
+    height: 30px;
+    width: 120px;
+
+}
+.icon{
+   color: black;
+   letter-spacing: 1px;
+   font-size: 17px; 
+}
+.home-design{
+    background: #774f1a;
+    width: 596px;
+    height: 920px;
+    color: white;
+}
+.home{
+    background-image: url(/images/unsplash_YqFz7UMm8qE.png);
+    width: 596px;
+    height: 920px;
+    background-repeat: no-repeat;
+}
+    
+}
